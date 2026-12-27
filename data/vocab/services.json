@@ -1,0 +1,9 @@
+{
+  "gateway": 0,
+  "order": 1,
+  "payment": 2,
+  "inventory": 3,
+  "user": 4,
+  "notification": 5,
+  "shipping": 6
+}

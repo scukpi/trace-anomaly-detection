@@ -1,0 +1,19 @@
+# H2 内存库（无需 Navicat，适合快速调试；重启后数据清空）
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:trace_anomaly;DB_CLOSE_DELAY=-1;MODE=MySQL
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console

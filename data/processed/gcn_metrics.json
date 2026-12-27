@@ -1,0 +1,14 @@
+{
+  "val_f1": 0.9197080291970803,
+  "test": {
+    "trace_accuracy": 0.955,
+    "trace_precision": 0.9846153846153847,
+    "trace_recall": 0.8888888888888888,
+    "trace_f1": 0.9343065693430657,
+    "trace_auc": 0.9662543402777778,
+    "node_f1": 0.7226890756302521,
+    "root_cause_at_1": 0.7916666666666666,
+    "root_cause_at_3": 1.0,
+    "anomaly_trace_count": 72
+  }
+}

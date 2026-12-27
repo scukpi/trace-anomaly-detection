@@ -1,0 +1,9090 @@
+[
+  {
+    "traceId": "T-ca4eae9a",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 231,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 132
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 7,
+        "status": "OK",
+        "startTime": 157
+      }
+    ]
+  },
+  {
+    "traceId": "T-934f5876",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 155,
+        "status": "ERROR",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-9ff24545",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-4b88ee65",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 36
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 42,
+        "status": "OK",
+        "startTime": 45
+      }
+    ]
+  },
+  {
+    "traceId": "T-6bdd4304",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 34
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 62,
+        "status": "OK",
+        "startTime": 45
+      }
+    ]
+  },
+  {
+    "traceId": "T-a9e17650",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 44,
+        "status": "OK",
+        "startTime": 34
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 60,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-d935c616",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 27
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 50
+      }
+    ]
+  },
+  {
+    "traceId": "T-f7b405b6",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 53,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 55
+      }
+    ]
+  },
+  {
+    "traceId": "T-ca2db63d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-6a46e17d",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 56,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 86,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-4bb57afb",
+    "isAnomaly": true,
+    "rootCause": "shipping",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 155,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 95
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 40,
+        "status": "OK",
+        "startTime": 106
+      }
+    ]
+  },
+  {
+    "traceId": "T-cc23c19c",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 60,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 36
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 57,
+        "status": "OK",
+        "startTime": 51
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 79
+      }
+    ]
+  },
+  {
+    "traceId": "T-4038c997",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 43,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 43
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 55
+      }
+    ]
+  },
+  {
+    "traceId": "T-86844e2b",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 13
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 27
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 46
+      }
+    ]
+  },
+  {
+    "traceId": "T-6f3698f6",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-0ea9af3c",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 45,
+        "status": "ERROR",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 28
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 41
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 63
+      }
+    ]
+  },
+  {
+    "traceId": "T-27133e92",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 40
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 51
+      }
+    ]
+  },
+  {
+    "traceId": "T-a0f3827a",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 40
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 430,
+        "status": "OK",
+        "startTime": 51
+      }
+    ]
+  },
+  {
+    "traceId": "T-5202db17",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 15
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 55
+      }
+    ]
+  },
+  {
+    "traceId": "T-3e91d0b8",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-bb6dc838",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 55
+      }
+    ]
+  },
+  {
+    "traceId": "T-de36cd9d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 42,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 51
+      }
+    ]
+  },
+  {
+    "traceId": "T-5e0f0b34",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 35
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 60
+      }
+    ]
+  },
+  {
+    "traceId": "T-38ffad33",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-a7f051ea",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 133,
+        "status": "ERROR",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 75
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 90
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 112
+      }
+    ]
+  },
+  {
+    "traceId": "T-e8d1a6c5",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 53,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-420edef6",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 41,
+        "status": "OK",
+        "startTime": 36
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 7,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-70e13928",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 141,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 55,
+        "status": "OK",
+        "startTime": 90
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 117
+      }
+    ]
+  },
+  {
+    "traceId": "T-6d59a999",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 148,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-34cf2634",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 44,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 51
+      }
+    ]
+  },
+  {
+    "traceId": "T-9503be15",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 44
+      }
+    ]
+  },
+  {
+    "traceId": "T-994fd3f9",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 132,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 72
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 87
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 99
+      }
+    ]
+  },
+  {
+    "traceId": "T-27f3ab5d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 37,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 42
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 59,
+        "status": "OK",
+        "startTime": 54
+      }
+    ]
+  },
+  {
+    "traceId": "T-f37e1e75",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 57,
+        "status": "OK",
+        "startTime": 42
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 95,
+        "status": "OK",
+        "startTime": 70
+      }
+    ]
+  },
+  {
+    "traceId": "T-3d00f606",
+    "isAnomaly": true,
+    "rootCause": "shipping",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 295,
+        "status": "ERROR",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 169
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 60,
+        "status": "OK",
+        "startTime": 178
+      }
+    ]
+  },
+  {
+    "traceId": "T-7cbe87c3",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-5d461499",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 39
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 60,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-41c14163",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 225,
+        "status": "ERROR",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 144
+      }
+    ]
+  },
+  {
+    "traceId": "T-521fe2c0",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 158,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 87
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 97
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 121
+      }
+    ]
+  },
+  {
+    "traceId": "T-8c71e8ea",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 82,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 47
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 59,
+        "status": "OK",
+        "startTime": 53
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 150,
+        "status": "OK",
+        "startTime": 82
+      }
+    ]
+  },
+  {
+    "traceId": "T-1c8ee566",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 15
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-50acfb2e",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 61,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 52
+      }
+    ]
+  },
+  {
+    "traceId": "T-3f9e58b0",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 169,
+        "status": "ERROR",
+        "startTime": 43
+      }
+    ]
+  },
+  {
+    "traceId": "T-b41ad913",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 15
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 54
+      }
+    ]
+  },
+  {
+    "traceId": "T-affc10a5",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 44,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 55
+      }
+    ]
+  },
+  {
+    "traceId": "T-e8aad910",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 38,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 37
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 66
+      }
+    ]
+  },
+  {
+    "traceId": "T-96fdf2c8",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 13
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 402,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 224
+      }
+    ]
+  },
+  {
+    "traceId": "T-a1f6e408",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 55
+      }
+    ]
+  },
+  {
+    "traceId": "T-838d173f",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 26
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 44
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 57
+      }
+    ]
+  },
+  {
+    "traceId": "T-c807b22a",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 41,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 41
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-6f4add96",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 105,
+        "status": "ERROR",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 73
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 93,
+        "status": "OK",
+        "startTime": 100
+      }
+    ]
+  },
+  {
+    "traceId": "T-46374d00",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 54
+      }
+    ]
+  },
+  {
+    "traceId": "T-678da6d9",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 10
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 67,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 66
+      }
+    ]
+  },
+  {
+    "traceId": "T-33a0e9e8",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 99,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 58
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 230,
+        "status": "OK",
+        "startTime": 73
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 57,
+        "status": "OK",
+        "startTime": 188
+      }
+    ]
+  },
+  {
+    "traceId": "T-47497dee",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 106,
+        "status": "ERROR",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 179,
+        "status": "OK",
+        "startTime": 60
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 149
+      }
+    ]
+  },
+  {
+    "traceId": "T-c43b64b9",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 44,
+        "status": "OK",
+        "startTime": 28
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 50
+      }
+    ]
+  },
+  {
+    "traceId": "T-6bfba76f",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 37,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 163,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 106
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 131
+      }
+    ]
+  },
+  {
+    "traceId": "T-b7b040ef",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 35
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 45
+      }
+    ]
+  },
+  {
+    "traceId": "T-5675d157",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 228,
+        "status": "ERROR",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 145,
+        "status": "OK",
+        "startTime": 133
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 205
+      }
+    ]
+  },
+  {
+    "traceId": "T-2f25691b",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 47
+      }
+    ]
+  },
+  {
+    "traceId": "T-f9e07bf2",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 36
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 49
+      }
+    ]
+  },
+  {
+    "traceId": "T-865be872",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 40,
+        "status": "OK",
+        "startTime": 15
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 35
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-a9c3874d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 4
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 47
+      }
+    ]
+  },
+  {
+    "traceId": "T-a5c6c0e1",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 37
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 51
+      }
+    ]
+  },
+  {
+    "traceId": "T-64c848a6",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 55,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 60
+      }
+    ]
+  },
+  {
+    "traceId": "T-64e67c77",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 63,
+        "status": "ERROR",
+        "startTime": 52
+      }
+    ]
+  },
+  {
+    "traceId": "T-4a711735",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 39
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-d3438358",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 46
+      }
+    ]
+  },
+  {
+    "traceId": "T-dc1f441f",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 42,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 27
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 50
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 66
+      }
+    ]
+  },
+  {
+    "traceId": "T-2fee5b30",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 250,
+        "status": "ERROR",
+        "startTime": 14
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 139
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 161
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 184
+      }
+    ]
+  },
+  {
+    "traceId": "T-91416266",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 41
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 44,
+        "status": "OK",
+        "startTime": 54
+      }
+    ]
+  },
+  {
+    "traceId": "T-14385b0e",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-62b81c1f",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 26
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 41
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-d35cb4f0",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 35
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 60
+      }
+    ]
+  },
+  {
+    "traceId": "T-c38e8cca",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 35
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 41,
+        "status": "OK",
+        "startTime": 44
+      }
+    ]
+  },
+  {
+    "traceId": "T-606c1c83",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 15
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 6,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-793159c1",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-8f3bb5e1",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 63,
+        "status": "OK",
+        "startTime": 42
+      }
+    ]
+  },
+  {
+    "traceId": "T-28ea8e44",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 37
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 60
+      }
+    ]
+  },
+  {
+    "traceId": "T-d869301c",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 56,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 28
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 42
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 56
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 281,
+        "status": "ERROR",
+        "startTime": 66
+      }
+    ]
+  },
+  {
+    "traceId": "T-445de0d7",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 49
+      }
+    ]
+  },
+  {
+    "traceId": "T-44dbccd9",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 38,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 37
+      }
+    ]
+  },
+  {
+    "traceId": "T-b0555857",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 26
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 62
+      }
+    ]
+  },
+  {
+    "traceId": "T-0d2b00c5",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 100,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 56
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 66
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 142,
+        "status": "ERROR",
+        "startTime": 91
+      }
+    ]
+  },
+  {
+    "traceId": "T-d4ff43f4",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 26
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 55,
+        "status": "OK",
+        "startTime": 37
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 64
+      }
+    ]
+  },
+  {
+    "traceId": "T-7381ad18",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 37
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 47
+      }
+    ]
+  },
+  {
+    "traceId": "T-ddcd8d3f",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 14
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 61,
+        "status": "OK",
+        "startTime": 28
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 51,
+        "status": "ERROR",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-82f75733",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 46
+      }
+    ]
+  },
+  {
+    "traceId": "T-1f85c7ce",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 193,
+        "status": "ERROR",
+        "startTime": 13
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 185,
+        "status": "OK",
+        "startTime": 109
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 201
+      }
+    ]
+  },
+  {
+    "traceId": "T-ad957895",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 47
+      }
+    ]
+  },
+  {
+    "traceId": "T-bc0c3989",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 202,
+        "status": "ERROR",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 130
+      }
+    ]
+  },
+  {
+    "traceId": "T-cde7bd68",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 35
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 59
+      }
+    ]
+  },
+  {
+    "traceId": "T-ff7c624f",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 266,
+        "status": "ERROR",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 140
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 159
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 169
+      }
+    ]
+  },
+  {
+    "traceId": "T-b980341d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 34
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 61
+      }
+    ]
+  },
+  {
+    "traceId": "T-05e0cb31",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 41
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-5bcb666e",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-4ca1b548",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 42
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-387e0969",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-9ee1e05d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 36
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 61
+      }
+    ]
+  },
+  {
+    "traceId": "T-91592ec9",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 176,
+        "status": "ERROR",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 70,
+        "status": "OK",
+        "startTime": 104
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 139
+      }
+    ]
+  },
+  {
+    "traceId": "T-28e0c42d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 40,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 40
+      }
+    ]
+  },
+  {
+    "traceId": "T-ba58d979",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 43,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 102,
+        "status": "ERROR",
+        "startTime": 21
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 72
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 86
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 112
+      }
+    ]
+  },
+  {
+    "traceId": "T-d7cff47b",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-07984830",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 205,
+        "status": "ERROR",
+        "startTime": 35
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 137
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 156
+      }
+    ]
+  },
+  {
+    "traceId": "T-f75a23c1",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 37,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 41
+      }
+    ]
+  },
+  {
+    "traceId": "T-9a4524ba",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 43,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 42
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 51
+      }
+    ]
+  },
+  {
+    "traceId": "T-f2462024",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 37
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 50
+      }
+    ]
+  },
+  {
+    "traceId": "T-2b47f454",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 34
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 59
+      }
+    ]
+  },
+  {
+    "traceId": "T-99865f9a",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 15
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 28
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-7dc8d6af",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 61,
+        "status": "ERROR",
+        "startTime": 51
+      }
+    ]
+  },
+  {
+    "traceId": "T-bb66e5e6",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 38,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 41
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 52
+      }
+    ]
+  },
+  {
+    "traceId": "T-f274fb63",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 59
+      }
+    ]
+  },
+  {
+    "traceId": "T-2487219a",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 38
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-84bf4e65",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 69,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 373,
+        "status": "OK",
+        "startTime": 50
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 236
+      }
+    ]
+  },
+  {
+    "traceId": "T-4d4a2d83",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 187,
+        "status": "OK",
+        "startTime": 15
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 108
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 133
+      }
+    ]
+  },
+  {
+    "traceId": "T-d93c8e7b",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 61,
+        "status": "OK",
+        "startTime": 47
+      }
+    ]
+  },
+  {
+    "traceId": "T-b9deec75",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 39
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 54
+      }
+    ]
+  },
+  {
+    "traceId": "T-fc4d550d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 45
+      }
+    ]
+  },
+  {
+    "traceId": "T-91d65ddf",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 11
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 54,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 244,
+        "status": "ERROR",
+        "startTime": 60
+      }
+    ]
+  },
+  {
+    "traceId": "T-4ca62b07",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 28
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 57
+      }
+    ]
+  },
+  {
+    "traceId": "T-adf82dd6",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 103,
+        "status": "ERROR",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 70
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 94
+      }
+    ]
+  },
+  {
+    "traceId": "T-43e80e7e",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 57,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-a860ffbe",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 255,
+        "status": "ERROR",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 144
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 159
+      }
+    ]
+  },
+  {
+    "traceId": "T-0ed51b4f",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 87,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 42,
+        "status": "OK",
+        "startTime": 50
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 71
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 440,
+        "status": "ERROR",
+        "startTime": 82
+      }
+    ]
+  },
+  {
+    "traceId": "T-153ebc5a",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 223,
+        "status": "OK",
+        "startTime": 39
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 184,
+        "status": "OK",
+        "startTime": 150
+      }
+    ]
+  },
+  {
+    "traceId": "T-6fef6778",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 84,
+        "status": "ERROR",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 49
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 74
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 103
+      }
+    ]
+  },
+  {
+    "traceId": "T-e09b8096",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 56,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 61
+      }
+    ]
+  },
+  {
+    "traceId": "T-6be920dc",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 37,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 61,
+        "status": "OK",
+        "startTime": 37
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 67
+      }
+    ]
+  },
+  {
+    "traceId": "T-1c08dedc",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 40,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 27
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 49,
+        "status": "OK",
+        "startTime": 39
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 63
+      }
+    ]
+  },
+  {
+    "traceId": "T-bec1e23d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 47
+      }
+    ]
+  },
+  {
+    "traceId": "T-243eaa29",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 53,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 173,
+        "status": "OK",
+        "startTime": 26
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 112
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 125
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 149
+      }
+    ]
+  },
+  {
+    "traceId": "T-f3e77b34",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 60,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 60
+      }
+    ]
+  },
+  {
+    "traceId": "T-c5e8e952",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 46
+      }
+    ]
+  },
+  {
+    "traceId": "T-213f2235",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 120,
+        "status": "ERROR",
+        "startTime": 14
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 74
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 98
+      }
+    ]
+  },
+  {
+    "traceId": "T-962c51c3",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 14
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 50
+      }
+    ]
+  },
+  {
+    "traceId": "T-3735b0f3",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 65,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 35,
+        "status": "ERROR",
+        "startTime": 61
+      }
+    ]
+  },
+  {
+    "traceId": "T-a044ebe8",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 250,
+        "status": "ERROR",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 132
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 140
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 85,
+        "status": "OK",
+        "startTime": 165
+      }
+    ]
+  },
+  {
+    "traceId": "T-c8b864de",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 53,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-397ea24a",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 229,
+        "status": "ERROR",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 135
+      }
+    ]
+  },
+  {
+    "traceId": "T-c883e9a2",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 15
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-14c94222",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 88,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 42,
+        "status": "OK",
+        "startTime": 51
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 209,
+        "status": "ERROR",
+        "startTime": 72
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 176
+      }
+    ]
+  },
+  {
+    "traceId": "T-0859369d",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 173,
+        "status": "ERROR",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 95
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 112
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 126
+      }
+    ]
+  },
+  {
+    "traceId": "T-1bc58de7",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 42,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 77,
+        "status": "ERROR",
+        "startTime": 44
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 82
+      }
+    ]
+  },
+  {
+    "traceId": "T-38bf849d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-e645c0af",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 42
+      }
+    ]
+  },
+  {
+    "traceId": "T-3eb4d87a",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 43
+      }
+    ]
+  },
+  {
+    "traceId": "T-69d0807d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 37,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 39
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 49
+      }
+    ]
+  },
+  {
+    "traceId": "T-c5eab869",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 391,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 7,
+        "status": "OK",
+        "startTime": 227
+      }
+    ]
+  },
+  {
+    "traceId": "T-0de2130a",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-3d63950f",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 36
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-02a05601",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 60,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 7,
+        "status": "OK",
+        "startTime": 52
+      }
+    ]
+  },
+  {
+    "traceId": "T-25ba488c",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-994cff6c",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 150,
+        "status": "ERROR",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 83
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 108
+      }
+    ]
+  },
+  {
+    "traceId": "T-f0326790",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 32,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 36
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 53,
+        "status": "OK",
+        "startTime": 46
+      }
+    ]
+  },
+  {
+    "traceId": "T-88f169ef",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 44,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 43
+      }
+    ]
+  },
+  {
+    "traceId": "T-0bcbee2f",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 97,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 388,
+        "status": "OK",
+        "startTime": 64
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 258
+      }
+    ]
+  },
+  {
+    "traceId": "T-f56922a8",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 55,
+        "status": "OK",
+        "startTime": 26
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 191,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-7035576d",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 14
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 49,
+        "status": "ERROR",
+        "startTime": 51
+      }
+    ]
+  },
+  {
+    "traceId": "T-1ca23580",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 36
+      }
+    ]
+  },
+  {
+    "traceId": "T-fd06e6a9",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 41,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 127,
+        "status": "OK",
+        "startTime": 50
+      }
+    ]
+  },
+  {
+    "traceId": "T-19fed6d1",
+    "isAnomaly": true,
+    "rootCause": "inventory",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 28
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 118,
+        "status": "ERROR",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-9f48abbb",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 21
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 40
+      }
+    ]
+  },
+  {
+    "traceId": "T-0dd8687d",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 188,
+        "status": "ERROR",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 103
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 57,
+        "status": "OK",
+        "startTime": 111
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 139
+      }
+    ]
+  },
+  {
+    "traceId": "T-b9fd4e00",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 49
+      }
+    ]
+  },
+  {
+    "traceId": "T-a7778013",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 57,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 60
+      }
+    ]
+  },
+  {
+    "traceId": "T-afcd45a2",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-29a37b7b",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 53,
+        "status": "OK",
+        "startTime": 31
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 57
+      }
+    ]
+  },
+  {
+    "traceId": "T-c396e488",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 42,
+        "status": "OK",
+        "startTime": 32
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 53
+      }
+    ]
+  },
+  {
+    "traceId": "T-6a730037",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 320,
+        "status": "OK",
+        "startTime": 34
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 194
+      }
+    ]
+  },
+  {
+    "traceId": "T-f013bf0d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 10,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 56,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-e14ab1dd",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 54
+      }
+    ]
+  },
+  {
+    "traceId": "T-976cf152",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 264,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 154
+      }
+    ]
+  },
+  {
+    "traceId": "T-7d65c05f",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 35
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 43,
+        "status": "OK",
+        "startTime": 49
+      }
+    ]
+  },
+  {
+    "traceId": "T-19425394",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 178,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 63,
+        "status": "OK",
+        "startTime": 98
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 129
+      }
+    ]
+  },
+  {
+    "traceId": "T-de9f8333",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 47,
+        "status": "OK",
+        "startTime": 20
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 43
+      }
+    ]
+  },
+  {
+    "traceId": "T-1d1382d2",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 108,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 63
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 78
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 93
+      }
+    ]
+  },
+  {
+    "traceId": "T-3ac2dedf",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 23,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 39,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 37
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 58,
+        "status": "OK",
+        "startTime": 52
+      }
+    ]
+  },
+  {
+    "traceId": "T-f7fadbb7",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 29,
+        "status": "OK",
+        "startTime": 14
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 61,
+        "status": "OK",
+        "startTime": 28
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 8,
+        "status": "OK",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-7c099254",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 42
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 63,
+        "status": "OK",
+        "startTime": 54
+      }
+    ]
+  },
+  {
+    "traceId": "T-28bdc910",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 18,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 38,
+        "status": "OK",
+        "startTime": 24
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 43
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-855dbf90",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 45
+      }
+    ]
+  },
+  {
+    "traceId": "T-95ebaebd",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 223,
+        "status": "ERROR",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 128
+      }
+    ]
+  },
+  {
+    "traceId": "T-e3764e7f",
+    "isAnomaly": true,
+    "rootCause": "user",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 18
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 66,
+        "status": "ERROR",
+        "startTime": 31
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 100,
+        "status": "OK",
+        "startTime": 64
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 114
+      }
+    ]
+  },
+  {
+    "traceId": "T-58b6f88d",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 28,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 40
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 49
+      }
+    ]
+  },
+  {
+    "traceId": "T-ca6dce34",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 41,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 38,
+        "status": "OK",
+        "startTime": 27
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 46
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 45,
+        "status": "OK",
+        "startTime": 58
+      }
+    ]
+  },
+  {
+    "traceId": "T-87f04ff3",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 10
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 22
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 38
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 63
+      }
+    ]
+  },
+  {
+    "traceId": "T-4abf645f",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 36,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 43,
+        "status": "OK",
+        "startTime": 25
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 46
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 59
+      }
+    ]
+  },
+  {
+    "traceId": "T-16982c06",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 50,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 44
+      }
+    ]
+  },
+  {
+    "traceId": "T-00a19ddc",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 9
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 27,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 53,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 56
+      }
+    ]
+  },
+  {
+    "traceId": "T-d31d9f36",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 38,
+        "status": "OK",
+        "startTime": 17
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 52,
+        "status": "OK",
+        "startTime": 36
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 44,
+        "status": "OK",
+        "startTime": 62
+      }
+    ]
+  },
+  {
+    "traceId": "T-3d166c2b",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 156,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 34,
+        "status": "OK",
+        "startTime": 86
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 103
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 55,
+        "status": "OK",
+        "startTime": 116
+      }
+    ]
+  },
+  {
+    "traceId": "T-a8641f60",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 11,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 60,
+        "status": "OK",
+        "startTime": 5
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 35
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 21,
+        "status": "OK",
+        "startTime": 52
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 142,
+        "status": "ERROR",
+        "startTime": 62
+      }
+    ]
+  },
+  {
+    "traceId": "T-3a1d6c7c",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 31,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 48,
+        "status": "OK",
+        "startTime": 33
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 25,
+        "status": "OK",
+        "startTime": 57
+      }
+    ]
+  },
+  {
+    "traceId": "T-291dab64",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 14,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 33,
+        "status": "OK",
+        "startTime": 14
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 38,
+        "status": "OK",
+        "startTime": 30
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 49
+      }
+    ]
+  },
+  {
+    "traceId": "T-8d9b6417",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 35,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 51,
+        "status": "OK",
+        "startTime": 23
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 48
+      }
+    ]
+  },
+  {
+    "traceId": "T-0c2821ac",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 13,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 20,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 26,
+        "status": "OK",
+        "startTime": 16
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 57,
+        "status": "OK",
+        "startTime": 29
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 57
+      }
+    ]
+  },
+  {
+    "traceId": "T-30fc37e0",
+    "isAnomaly": false,
+    "rootCause": null,
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 16,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 56,
+        "status": "OK",
+        "startTime": 34
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 9,
+        "status": "OK",
+        "startTime": 62
+      }
+    ]
+  },
+  {
+    "traceId": "T-67e00318",
+    "isAnomaly": true,
+    "rootCause": "notification",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 17,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 8
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s2",
+        "service": "order",
+        "duration": 30,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s3",
+        "service": "payment",
+        "duration": 46,
+        "status": "OK",
+        "startTime": 34
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s3",
+        "service": "notification",
+        "duration": 30,
+        "status": "ERROR",
+        "startTime": 57
+      }
+    ]
+  },
+  {
+    "traceId": "T-78a67f3e",
+    "isAnomaly": true,
+    "rootCause": "order",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 12,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 175,
+        "status": "OK",
+        "startTime": 6
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "shipping",
+        "duration": 37,
+        "status": "OK",
+        "startTime": 93
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 111
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s4",
+        "service": "payment",
+        "duration": 55,
+        "status": "OK",
+        "startTime": 120
+      }
+    ]
+  },
+  {
+    "traceId": "T-001a2b52",
+    "isAnomaly": true,
+    "rootCause": "payment",
+    "spans": [
+      {
+        "spanId": "s1",
+        "parentSpanId": null,
+        "service": "gateway",
+        "duration": 15,
+        "status": "OK",
+        "startTime": 0
+      },
+      {
+        "spanId": "s2",
+        "parentSpanId": "s1",
+        "service": "order",
+        "duration": 24,
+        "status": "OK",
+        "startTime": 7
+      },
+      {
+        "spanId": "s3",
+        "parentSpanId": "s1",
+        "service": "user",
+        "duration": 19,
+        "status": "OK",
+        "startTime": 19
+      },
+      {
+        "spanId": "s4",
+        "parentSpanId": "s2",
+        "service": "payment",
+        "duration": 175,
+        "status": "ERROR",
+        "startTime": 28
+      },
+      {
+        "spanId": "s5",
+        "parentSpanId": "s2",
+        "service": "inventory",
+        "duration": 22,
+        "status": "OK",
+        "startTime": 115
+      }
+    ]
+  }
+]

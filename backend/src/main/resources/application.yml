@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: trace-anomaly-backend
+  profiles:
+    active: mysql   # 使用 MySQL；无 MySQL 时可改为 h2
+
+server:
+  port: 8080
+
+ai:
+  service:
+    url: http://localhost:8000
+
+# AIOps 转换数据目录（aiops_test.json / aiops_all.json 等）
+aiops:
+  dataset:
+    path: d:/Projects/trace-anomaly-detection/data/raw
+
+cors:
+  allowed-origins: http://localhost:5173,http://localhost:3000
